@@ -49,7 +49,7 @@ What each maker says on its own pages, as of December 2026. "Not mentioned" mean
 | | CopyHare | TeraCopy | FastCopy | Ultracopier |
 | --- | --- | --- | --- | --- |
 | Made for Android devices over USB | **Yes** | Not mentioned | Not mentioned | Has an Android version; USB not mentioned |
-| Takes over copy and paste in Explorer | Yes, between two drives and with Android devices | Yes | Optional, off at first | Replaces the copy window |
+| Takes over copy and paste in Explorer | Yes, between folders and drives of the PC, and with Android devices | Yes | Optional, off at first | Replaces the copy window |
 | Goes on when a drive or device is back | Yes | Yes | Not mentioned | Not mentioned |
 | Can go on after a restart of the PC | **Yes**, with Resume | Not mentioned | Continues some interrupted copies in the paid version; a restart is not mentioned | Not mentioned |
 | Several copies at the same time | Yes, with priority | One after another | One after another on the same drive; at the same time if you choose | Not mentioned |
@@ -107,9 +107,9 @@ What each maker says on its own pages, as of December 2026. "Not mentioned" mean
 
 ## Install
 
-1. Download `CopyHare-1.0.0-setup.exe` and open it.
+1. Download `CopyHare-1.0.1-setup.exe` and open it.
 2. Windows says "Windows protected your PC", because the installer has no paid certificate. Choose **More info**, then **Run anyway**.
-3. If you like, compare the file first with the SHA-256 number on the release page: `Get-FileHash CopyHare-1.0.0-setup.exe` in PowerShell.
+3. If you like, compare the file first with the SHA-256 number on the release page: `Get-FileHash CopyHare-1.0.1-setup.exe` in PowerShell.
 
 **If Smart App Control is on, Windows blocks CopyHare.** Windows has no exception for a single program. Please do not switch this protection off only for CopyHare.
 
@@ -119,7 +119,7 @@ To remove it: Windows Settings, Apps, CopyHare, Uninstall. It asks whether your 
 
 ## Good to know
 
-- In Explorer, CopyHare takes over copies between two drives and to or from an Android device. Copies within one drive stay with Windows, so you see the Windows window there. In CopyHare itself you can copy within one drive too.
+- In Explorer, CopyHare takes over every copy it can: between folders, drives, and Android devices. Windows keeps cut and paste within one drive, which takes no time, and folders that need administrator rights or are on the network. Ctrl+Z in Explorer does not undo a paste by CopyHare.
 - A very small right-click Paste may be done by Windows before CopyHare can take it. Ctrl+V has no such limit.
 - Replace on a USB stick is final: sticks have no Recycle Bin. CopyHare asks first, and leaves files with other names alone.
 - Tested with two Android devices so far, the AYN Thor and the HONOR Magic7 Pro (Android 17), and with one USB stick (NTFS). Others should work; tell us if yours does not.
