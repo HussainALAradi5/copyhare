@@ -14,33 +14,24 @@ Press Ctrl+C and Ctrl+V as always. CopyHare does the copying, shows what is real
 
 ## Why CopyHare
 
-**1. Big folders reach your Android device in minutes, not hours.**
-Windows sends files to a phone or handheld one by one and waits for an answer after each. With many small files that takes forever. CopyHare sends them as a few continuous streams.
-
-| The same folder: 183,018 files, 50.5 GB, USB 2.0 cable | Time |
-| --- | --- |
-| Windows, its own estimate while copying | about 16 hours |
-| CopyHare, measured | 25.5 minutes |
-
-Measured on one PC with one device, an AYN Thor. Your times depend on your cable, your device, and your files.
-
-**2. Many files reach your USB stick sooner.** CopyHare writes in the order and in the pieces a stick likes best.
-
-| To the same USB 3 stick | Windows | CopyHare |
+| | Windows copy | CopyHare |
 | --- | --- | --- |
-| 436 files, small and big, 170 MB | 22.0 s | 16.4 s |
-| 8 files of 20 MB | 22.9 s | 13.4 s |
-| One file of 400 MB | about the same | about the same |
+| Folders with many small files to an Android device | One file after the other | Many files together, so it is much faster |
+| The cable is pulled out | The copy stops | Waits, and goes on when the device is back |
+| The PC restarts | Start again and find out what is missing | Press Resume; only the rest is copied |
+| Copying the same folder again | Asks what to do with the files that are there | Sends only what is missing or changed |
+| Not enough space | Tells you there is not enough | Tells you before it starts |
+| Several copies at once | They compete with each other | Share the speed, let one go first, or set a limit |
+| Afterwards | The window closes | A history with a report for each copy |
 
-The middle of several rounds, taking turns, with one stick. Sticks differ a lot, and the same stick gets slower after much writing.
+Nothing new to learn: Ctrl+C, Ctrl+X, Ctrl+V, and right-click Paste work as before. One switch gives you the Windows copy window back.
 
-**3. A pulled cable or stick is not the end.** CopyHare waits, and goes on where it stopped when the device is back. If the PC restarts, press Resume: only what is missing is sent.
+It is free at home and at work, and sends nothing about you or your files to anybody.
 
-**4. Nothing new to learn.** Ctrl+C, Ctrl+X, Ctrl+V, and right-click Paste work as before. One switch gives you the Windows copy window back.
+### Coming next, in version 1.1
 
-**5. Free at home and at work.** No paid version, no locked features.
-
-**6. Private.** CopyHare sends nothing about you or your files to anybody.
+- **Your device is here:** plug in your phone or handheld, and CopyHare offers to send what is new or changed since the last time. Nothing is sent without your click.
+- **What fits:** when a copy is too big, CopyHare shows what fits, lets you choose, and shows what takes up the space.
 
 ## Features
 
