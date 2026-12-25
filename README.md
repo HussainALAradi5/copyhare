@@ -130,6 +130,6 @@ To remove it: Windows Settings, Apps, CopyHare, Uninstall. It asks whether your 
 
 ## Terms
 
-Free to use at home and at work, without any warranty: [terms](https://github.com/HussainALAradi5/copyhare/blob/main/terms.txt). The source code is not public. CopyHare contains free software by others; their licenses come with the installer.
+Free to use at home and at work, without any warranty: [terms](https://github.com/HussainALAradi5/copyhare/blob/main/terms.txt). You can read the [source code](https://github.com/HussainALAradi5/copyhare-source); it is not under a free license. CopyHare contains free software by others; their licenses come with the installer.
 
 Android is a trademark of Google LLC, Windows is a trademark of the Microsoft group of companies. The other names belong to their owners. CopyHare is not connected with any of them.
