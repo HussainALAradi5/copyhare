@@ -42,28 +42,6 @@ The middle of several rounds, taking turns, with one stick. Sticks differ a lot,
 
 **6. Private.** CopyHare sends nothing about you or your files to anybody.
 
-## Compared with other copy programs
-
-What each maker says on its own pages, as of December 2026. "Not mentioned" means we did not find it there.
-
-| | CopyHare | TeraCopy | FastCopy | Ultracopier |
-| --- | --- | --- | --- | --- |
-| Made for Android devices over USB | **Yes** | Not mentioned | Not mentioned | Has an Android version; USB not mentioned |
-| Takes over copy and paste in Explorer | Yes, between folders and drives of the PC, and with Android devices | Yes | Optional, off at first | Replaces the copy window |
-| Goes on when a drive or device is back | Yes | Yes | Not mentioned | Not mentioned |
-| Can go on after a restart of the PC | **Yes**, with Resume | Not mentioned | Continues some interrupted copies in the paid version; a restart is not mentioned | Not mentioned |
-| Several copies at the same time | Yes, with priority | One after another | One after another on the same drive; at the same time if you choose | Not mentioned |
-| Speed limit | Yes | Not mentioned | Yes | Paid version |
-| Compares the content of the files | Yes, optional | Yes, many methods | Yes, many methods | Paid version |
-| Free at work | **Yes** | No | No | Not mentioned |
-| Paid version | None | 49.95 USD | 48 USD, or 9.99 USD a year | $15 |
-
-**When another program fits better:**
-- You only copy between drives and need many checksum methods or checksum files: TeraCopy or FastCopy.
-- You use an older Windows than 10: FastCopy or Ultracopier.
-- You use a Mac or Linux: Ultracopier; TeraCopy also has a Mac version.
-- Between two drives we have only compared our speed with Windows, not with theirs, so we do not claim to be faster than them.
-
 ## Features
 
 **Copying**
