@@ -1,6 +1,6 @@
 # CopyHare
 
-**Fast copy and paste for Windows, Android devices, and drives.** Free, no ads, no account.
+**Fast copy and paste for Windows, Android devices, and drives.** Free, no ads, no account. **Only for Windows** (64-bit): the program runs on your PC, and nothing is installed on the Android device.
 
 Press Ctrl+C and Ctrl+V as always. CopyHare does the copying, shows what is really happening, and goes on by itself after a pulled cable.
 
