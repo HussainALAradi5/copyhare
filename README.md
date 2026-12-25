@@ -50,7 +50,7 @@ Do you want the Windows copy window back? Turn off one switch.
 
 ## Features
 
-| | |
+| Feature | What it does |
 | --- | --- |
 | **Copy** | Copy and move with Ctrl+C, Ctrl+X, Ctrl+V, or the right-click menu. Pause and resume |
 | **Check** | Every file is checked at the end. A move deletes the original only after that |
@@ -63,14 +63,14 @@ Do you want the Windows copy window back? Turn off one switch.
 
 ## Coming in version 1.1
 
-| | |
+| Feature | What it does |
 | --- | --- |
 | **Your device is here** | Plug in your Android device, and CopyHare offers to send what is new or changed. Nothing is sent without your click |
 | **What fits** | When a copy is too big, choose what to copy, and see what takes up the space |
 
 ## What you need
 
-| | |
+| For | You need |
 | --- | --- |
 | **Windows** | Windows 11, 64-bit. Windows 10 (1809 or newer) should work, but is not tested |
 | **Space** | About 35 MB |
