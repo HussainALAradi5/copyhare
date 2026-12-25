@@ -1,16 +1,39 @@
+<div align="center">
+
+<img src="pictures/logo.svg" alt="" width="96">
+
 # CopyHare
 
-**Faster copy and paste for Windows.** Free, no ads, no account.
+CopyHare is a Windows program that takes over copy and paste.<br>
+It copies big folders faster, shows you what is happening, and goes on by itself when a cable was pulled out.
 
-Press Ctrl+C and Ctrl+V as always. CopyHare does the copying, between folders, drives, USB sticks, and Android devices.
+**[Download](#download)** · [Pictures](#pictures) · [Why CopyHare](#why-copyhare) · [Features](#features) · [Install](#install) · [Help](#help)
 
-**[Download CopyHare](https://github.com/HussainALAradi5/copyhare/releases/latest)** (about 5 MB)
+</div>
 
-![The small copy window](pictures/copySmall-light.png)
+## About
 
-![Two copies at once](pictures/copyLanes-dark.png)
+You press Ctrl+C and Ctrl+V as always, and CopyHare does the copying instead of Windows. It works between folders, drives, USB sticks, and Android phones, tablets, and handhelds. It is made for what Windows is slow at: folders with thousands of small files, such as games, photos, and backups.
 
-![The start page](pictures/home-light.png)
+CopyHare is free, without ads and without an account.
+
+## Download
+
+**[Download the newest version](https://github.com/HussainALAradi5/copyhare/releases/latest)** (about 5 MB, for Windows 11)
+
+## Pictures
+
+**The copy window.** It opens when you paste, and shows the speed, the time left, and where the files go.
+
+![The small copy window during a copy](pictures/copySmall-light.png)
+
+**Several copies at once.** Each copy has its own line, here in the dark look.
+
+![The copy window with two copies](pictures/copyLanes-dark.png)
+
+**The main window.** Your devices and drives with their free space.
+
+![The start page with two devices and a drive](pictures/home-light.png)
 
 ## Why CopyHare
 
@@ -27,35 +50,33 @@ Do you want the Windows copy window back? Turn off one switch.
 
 ## Features
 
-**Copy**
-- Copy and move with Ctrl+C, Ctrl+X, Ctrl+V, or the right-click menu
-- Pause and resume
-- Every file is checked at the end; a move deletes the original only after that
-
-**See what happens**
-- A small window with the speed, the time left, and from where to where
-- A turtle when it is slow, a rabbit when it is fast
-- Tells you when the cable or the USB port is what slows it down
-
-**Manage**
-- Browse your Android device, make folders, rename, and delete
-- A command line tool for scripts
-
-**Comfort**
-- Light and dark, larger text, works with the keyboard alone
-- Tells you about updates, or installs them by itself if you like
+| | |
+| --- | --- |
+| **Copy** | Copy and move with Ctrl+C, Ctrl+X, Ctrl+V, or the right-click menu. Pause and resume |
+| **Check** | Every file is checked at the end. A move deletes the original only after that |
+| **Watch** | The speed, the time left, and from where to where. A turtle when it is slow, a rabbit when it is fast |
+| **Find the brake** | Tells you when the cable or the USB port is what slows it down |
+| **Manage** | Browse your Android device, make folders, rename, and delete |
+| **Look** | Light or dark, larger text, and everything works with the keyboard alone |
+| **Update** | Tells you about new versions, or installs them by itself if you like |
+| **Scripts** | A command line tool |
 
 ## Coming in version 1.1
 
-- **Your device is here:** plug in your Android device, and CopyHare offers to send what is new or changed. Nothing is sent without your click.
-- **What fits:** when a copy is too big, choose what to copy, and see what takes up the space.
+| | |
+| --- | --- |
+| **Your device is here** | Plug in your Android device, and CopyHare offers to send what is new or changed. Nothing is sent without your click |
+| **What fits** | When a copy is too big, choose what to copy, and see what takes up the space |
 
 ## What you need
 
-- Windows 11, 64-bit. Windows 10 (1809 or newer) should work, but is not tested.
-- About 35 MB of space. No administrator rights.
-- Internet for the download, for updates, and once for Google's Android tools. Copying works without it.
-- For Android devices: a USB data cable, and USB debugging switched on. CopyHare shows you how.
+| | |
+| --- | --- |
+| **Windows** | Windows 11, 64-bit. Windows 10 (1809 or newer) should work, but is not tested |
+| **Space** | About 35 MB |
+| **Rights** | No administrator rights |
+| **Internet** | For the download, for updates, and once for Google's Android tools. Copying works without it |
+| **Android devices** | A USB data cable, and USB debugging switched on. CopyHare shows you how |
 
 ## Install
 
@@ -64,21 +85,39 @@ Do you want the Windows copy window back? Turn off one switch.
 
 If Smart App Control is on, Windows blocks CopyHare. Please do not switch this protection off only for CopyHare.
 
+## Update and remove
+
 A newer version keeps your history and settings. To remove CopyHare: Windows Settings, Apps, CopyHare, Uninstall.
 
 ## Good to know
 
-- Windows still does some copies itself: cut and paste within one drive, which takes no time, network folders, and folders that need administrator rights.
-- Ctrl+Z does not undo a paste by CopyHare.
-- Replace on a USB stick is final, because sticks have no Recycle Bin. CopyHare asks first.
-- During a big copy, the Android device may disappear from Explorer. It comes back when the copy ends. You can switch this off.
-- FAT32 sticks and cards cannot hold files over 4 GB. CopyHare tells you before it starts.
-- Tested with only a few devices so far. SD cards and FAT32 or exFAT sticks are not tested yet. [Tell us](https://github.com/HussainALAradi5/copyhare/issues) if something does not work.
-- Not supported: iPhone, copying over Wi-Fi, Mac, and Linux. The program is in English only.
+**What Windows still does itself**
+- Cut and paste within one drive, which takes no time
+- Network folders, and folders that need administrator rights
 
-## Privacy and terms
+**What is different from Windows**
+- Ctrl+Z does not undo a paste by CopyHare
+- During a big copy, the Android device may disappear from Explorer. It comes back when the copy ends. You can switch this off
 
-CopyHare sends nothing about you or your files to anybody. It is free at home and at work, without any warranty: [terms](https://github.com/HussainALAradi5/copyhare/blob/main/terms.txt).
+**USB sticks and cards**
+- Replace on a USB stick is final, because sticks have no Recycle Bin. CopyHare asks first
+- FAT32 cannot hold files over 4 GB. CopyHare tells you before it starts
+
+**Not tested or not supported yet**
+- Tested with only a few devices so far. SD cards and FAT32 or exFAT sticks are not tested yet
+- Not supported: iPhone, copying over Wi-Fi, Mac, and Linux. The program is in English only
+
+## Help
+
+Something does not work, or you have an idea? [Write it here](https://github.com/HussainALAradi5/copyhare/issues).
+
+## Privacy
+
+CopyHare sends nothing about you or your files to anybody.
+
+## Terms
+
+Free at home and at work, without any warranty: [terms](https://github.com/HussainALAradi5/copyhare/blob/main/terms.txt).
 
 You can read the [source code](https://github.com/HussainALAradi5/copyhare-source); it is not under a free license. The licenses of the free software inside CopyHare come with the installer.
 
